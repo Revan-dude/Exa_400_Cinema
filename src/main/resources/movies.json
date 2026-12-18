@@ -1,0 +1,202 @@
+[
+  {
+    "id": 15,
+    "title": "Shrek",
+    "genre": "ANIMATION",
+    "duration": 90,
+    "releaseYear": 2001,
+    "ageRating": 0
+  },
+  {
+    "id": 7,
+    "title": "Paddington",
+    "genre": "COMEDY",
+    "duration": 95,
+    "releaseYear": 2014,
+    "ageRating": 0
+  },
+  {
+    "id": 25,
+    "title": "The Prestige",
+    "genre": "THRILLER",
+    "duration": 130,
+    "releaseYear": 2006,
+    "ageRating": 12
+  },
+  {
+    "id": 24,
+    "title": "Coco",
+    "genre": "ANIMATION",
+    "duration": 105,
+    "releaseYear": 2017,
+    "ageRating": 0
+  },
+  {
+    "id": 6,
+    "title": "The Grand Budapest Hotel",
+    "genre": "COMEDY",
+    "duration": 99,
+    "releaseYear": 2014,
+    "ageRating": 12
+  },
+  {
+    "id": 5,
+    "title": "The Matrix",
+    "genre": "SCIENCE_FICTION",
+    "duration": 136,
+    "releaseYear": 1999,
+    "ageRating": 16
+  },
+  {
+    "id": 23,
+    "title": "Home Alone",
+    "genre": "COMEDY",
+    "duration": 103,
+    "releaseYear": 1990,
+    "ageRating": 6
+  },
+  {
+    "id": 22,
+    "title": "The Truman Show",
+    "genre": "DRAMA",
+    "duration": 103,
+    "releaseYear": 1998,
+    "ageRating": 12
+  },
+  {
+    "id": 19,
+    "title": "Gone Girl",
+    "genre": "THRILLER",
+    "duration": 149,
+    "releaseYear": 2014,
+    "ageRating": 16
+  },
+  {
+    "id": 11,
+    "title": "The Conjuring",
+    "genre": "HORROR",
+    "duration": 112,
+    "releaseYear": 2013,
+    "ageRating": 16
+  },
+  {
+    "id": 17,
+    "title": "Inside Out",
+    "genre": "ANIMATION",
+    "duration": 95,
+    "releaseYear": 2015,
+    "ageRating": 0
+  },
+  {
+    "id": 9,
+    "title": "The Green Mile",
+    "genre": "DRAMA",
+    "duration": 189,
+    "releaseYear": 1999,
+    "ageRating": 16
+  },
+  {
+    "id": 13,
+    "title": "The Lord of the Rings",
+    "genre": "FANTASY",
+    "duration": 178,
+    "releaseYear": 2001,
+    "ageRating": 12
+  },
+  {
+    "id": 20,
+    "title": "Jurassic Park",
+    "genre": "ACTION",
+    "duration": 127,
+    "releaseYear": 1993,
+    "ageRating": 12
+  },
+  {
+    "id": 14,
+    "title": "Harry Potter and the Philosopher’s Stone",
+    "genre": "FANTASY",
+    "duration": 152,
+    "releaseYear": 2001,
+    "ageRating": 6
+  },
+  {
+    "id": 16,
+    "title": "Finding Nemo",
+    "genre": "ANIMATION",
+    "duration": 100,
+    "releaseYear": 2003,
+    "ageRating": 0
+  },
+  {
+    "id": 18,
+    "title": "Knives Out",
+    "genre": "THRILLER",
+    "duration": 130,
+    "releaseYear": 2019,
+    "ageRating": 12
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "genre": "ACTION",
+    "duration": 152,
+    "releaseYear": 2008,
+    "ageRating": 16
+  },
+  {
+    "id": 21,
+    "title": "The Martian",
+    "genre": "SCIENCE_FICTION",
+    "duration": 144,
+    "releaseYear": 2015,
+    "ageRating": 12
+  },
+  {
+    "id": 2,
+    "title": "Inception",
+    "genre": "SCIENCE_FICTION",
+    "duration": 148,
+    "releaseYear": 2010,
+    "ageRating": 12
+  },
+  {
+    "id": 8,
+    "title": "Forrest Gump",
+    "genre": "DRAMA",
+    "duration": 142,
+    "releaseYear": 1994,
+    "ageRating": 12
+  },
+  {
+    "id": 10,
+    "title": "Titanic",
+    "genre": "DRAMA",
+    "duration": 194,
+    "releaseYear": 1997,
+    "ageRating": 12
+  },
+  {
+    "id": 12,
+    "title": "A Quiet Place",
+    "genre": "HORROR",
+    "duration": 90,
+    "releaseYear": 2018,
+    "ageRating": 16
+  },
+  {
+    "id": 4,
+    "title": "Gladiator",
+    "genre": "ACTION",
+    "duration": 155,
+    "releaseYear": 2000,
+    "ageRating": 16
+  },
+  {
+    "id": 1,
+    "title": "Interstellar",
+    "genre": "SCIENCE_FICTION",
+    "duration": 169,
+    "releaseYear": 2014,
+    "ageRating": 12
+  }
+]

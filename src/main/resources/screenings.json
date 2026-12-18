@@ -1,0 +1,542 @@
+[
+  {
+    "id": 10,
+    "movieId": 10,
+    "date": "2026-12-21",
+    "time": "16:30:00",
+    "capacity": 120,
+    "soldTickets": 76,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 58,
+    "movieId": 14,
+    "date": "2027-01-02",
+    "time": "16:30:00",
+    "capacity": 100,
+    "soldTickets": 98,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 13,
+    "movieId": 13,
+    "date": "2026-12-22",
+    "time": "14:00:00",
+    "capacity": 80,
+    "soldTickets": 28,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 37,
+    "movieId": 15,
+    "date": "2026-12-28",
+    "time": "14:00:00",
+    "capacity": 120,
+    "soldTickets": 51,
+    "ticketPrice": 12.0
+  },
+  {
+    "id": 35,
+    "movieId": 13,
+    "date": "2026-12-27",
+    "time": "19:00:00",
+    "capacity": 80,
+    "soldTickets": 0,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 59,
+    "movieId": 15,
+    "date": "2027-01-02",
+    "time": "19:00:00",
+    "capacity": 150,
+    "soldTickets": 136,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 31,
+    "movieId": 9,
+    "date": "2026-12-26",
+    "time": "19:00:00",
+    "capacity": 100,
+    "soldTickets": 82,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 60,
+    "movieId": 16,
+    "date": "2027-01-02",
+    "time": "21:30:00",
+    "capacity": 150,
+    "soldTickets": 83,
+    "ticketPrice": 12.0
+  },
+  {
+    "id": 40,
+    "movieId": 18,
+    "date": "2026-12-28",
+    "time": "21:30:00",
+    "capacity": 100,
+    "soldTickets": 96,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 21,
+    "movieId": 21,
+    "date": "2026-12-24",
+    "time": "14:00:00",
+    "capacity": 100,
+    "soldTickets": 0,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 12,
+    "movieId": 12,
+    "date": "2026-12-21",
+    "time": "21:30:00",
+    "capacity": 120,
+    "soldTickets": 44,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 23,
+    "movieId": 1,
+    "date": "2026-12-24",
+    "time": "19:00:00",
+    "capacity": 80,
+    "soldTickets": 38,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 6,
+    "movieId": 6,
+    "date": "2026-12-20",
+    "time": "16:30:00",
+    "capacity": 80,
+    "soldTickets": 30,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 27,
+    "movieId": 5,
+    "date": "2026-12-25",
+    "time": "19:00:00",
+    "capacity": 80,
+    "soldTickets": 80,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 11,
+    "movieId": 11,
+    "date": "2026-12-21",
+    "time": "19:00:00",
+    "capacity": 60,
+    "soldTickets": 49,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 17,
+    "movieId": 17,
+    "date": "2026-12-23",
+    "time": "14:00:00",
+    "capacity": 60,
+    "soldTickets": 47,
+    "ticketPrice": 12.0
+  },
+  {
+    "id": 56,
+    "movieId": 12,
+    "date": "2027-01-01",
+    "time": "21:30:00",
+    "capacity": 100,
+    "soldTickets": 0,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 28,
+    "movieId": 6,
+    "date": "2026-12-25",
+    "time": "21:30:00",
+    "capacity": 60,
+    "soldTickets": 0,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 14,
+    "movieId": 14,
+    "date": "2026-12-22",
+    "time": "16:30:00",
+    "capacity": 60,
+    "soldTickets": 0,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 30,
+    "movieId": 8,
+    "date": "2026-12-26",
+    "time": "16:30:00",
+    "capacity": 80,
+    "soldTickets": 60,
+    "ticketPrice": 12.0
+  },
+  {
+    "id": 51,
+    "movieId": 7,
+    "date": "2026-12-31",
+    "time": "19:00:00",
+    "capacity": 150,
+    "soldTickets": 69,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 52,
+    "movieId": 8,
+    "date": "2026-12-31",
+    "time": "21:30:00",
+    "capacity": 60,
+    "soldTickets": 19,
+    "ticketPrice": 12.0
+  },
+  {
+    "id": 25,
+    "movieId": 3,
+    "date": "2026-12-25",
+    "time": "14:00:00",
+    "capacity": 100,
+    "soldTickets": 59,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 19,
+    "movieId": 19,
+    "date": "2026-12-23",
+    "time": "19:00:00",
+    "capacity": 120,
+    "soldTickets": 11,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 55,
+    "movieId": 11,
+    "date": "2027-01-01",
+    "time": "19:00:00",
+    "capacity": 80,
+    "soldTickets": 65,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 33,
+    "movieId": 11,
+    "date": "2026-12-27",
+    "time": "14:00:00",
+    "capacity": 80,
+    "soldTickets": 5,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 18,
+    "movieId": 18,
+    "date": "2026-12-23",
+    "time": "16:30:00",
+    "capacity": 150,
+    "soldTickets": 150,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 7,
+    "movieId": 7,
+    "date": "2026-12-20",
+    "time": "19:00:00",
+    "capacity": 150,
+    "soldTickets": 0,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 32,
+    "movieId": 10,
+    "date": "2026-12-26",
+    "time": "21:30:00",
+    "capacity": 80,
+    "soldTickets": 42,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 53,
+    "movieId": 9,
+    "date": "2027-01-01",
+    "time": "14:00:00",
+    "capacity": 80,
+    "soldTickets": 59,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 9,
+    "movieId": 9,
+    "date": "2026-12-21",
+    "time": "14:00:00",
+    "capacity": 120,
+    "soldTickets": 120,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 50,
+    "movieId": 6,
+    "date": "2026-12-31",
+    "time": "16:30:00",
+    "capacity": 60,
+    "soldTickets": 44,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 44,
+    "movieId": 22,
+    "date": "2026-12-29",
+    "time": "21:30:00",
+    "capacity": 120,
+    "soldTickets": 12,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 47,
+    "movieId": 3,
+    "date": "2026-12-30",
+    "time": "19:00:00",
+    "capacity": 60,
+    "soldTickets": 25,
+    "ticketPrice": 12.0
+  },
+  {
+    "id": 3,
+    "movieId": 3,
+    "date": "2026-12-19",
+    "time": "19:00:00",
+    "capacity": 60,
+    "soldTickets": 44,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 39,
+    "movieId": 17,
+    "date": "2026-12-28",
+    "time": "19:00:00",
+    "capacity": 80,
+    "soldTickets": 72,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 41,
+    "movieId": 19,
+    "date": "2026-12-29",
+    "time": "14:00:00",
+    "capacity": 120,
+    "soldTickets": 115,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 4,
+    "movieId": 4,
+    "date": "2026-12-19",
+    "time": "21:30:00",
+    "capacity": 60,
+    "soldTickets": 38,
+    "ticketPrice": 12.0
+  },
+  {
+    "id": 48,
+    "movieId": 4,
+    "date": "2026-12-30",
+    "time": "21:30:00",
+    "capacity": 150,
+    "soldTickets": 120,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 1,
+    "movieId": 1,
+    "date": "2026-12-19",
+    "time": "14:00:00",
+    "capacity": 60,
+    "soldTickets": 2,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 57,
+    "movieId": 13,
+    "date": "2027-01-02",
+    "time": "14:00:00",
+    "capacity": 150,
+    "soldTickets": 51,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 45,
+    "movieId": 1,
+    "date": "2026-12-30",
+    "time": "14:00:00",
+    "capacity": 60,
+    "soldTickets": 60,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 49,
+    "movieId": 5,
+    "date": "2026-12-31",
+    "time": "14:00:00",
+    "capacity": 100,
+    "soldTickets": 0,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 36,
+    "movieId": 14,
+    "date": "2026-12-27",
+    "time": "21:30:00",
+    "capacity": 100,
+    "soldTickets": 100,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 38,
+    "movieId": 16,
+    "date": "2026-12-28",
+    "time": "16:30:00",
+    "capacity": 80,
+    "soldTickets": 34,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 2,
+    "movieId": 2,
+    "date": "2026-12-19",
+    "time": "16:30:00",
+    "capacity": 80,
+    "soldTickets": 29,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 22,
+    "movieId": 22,
+    "date": "2026-12-24",
+    "time": "16:30:00",
+    "capacity": 80,
+    "soldTickets": 9,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 5,
+    "movieId": 5,
+    "date": "2026-12-20",
+    "time": "14:00:00",
+    "capacity": 60,
+    "soldTickets": 2,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 15,
+    "movieId": 15,
+    "date": "2026-12-22",
+    "time": "19:00:00",
+    "capacity": 120,
+    "soldTickets": 13,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 16,
+    "movieId": 16,
+    "date": "2026-12-22",
+    "time": "21:30:00",
+    "capacity": 100,
+    "soldTickets": 78,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 8,
+    "movieId": 8,
+    "date": "2026-12-20",
+    "time": "21:30:00",
+    "capacity": 150,
+    "soldTickets": 51,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 54,
+    "movieId": 10,
+    "date": "2027-01-01",
+    "time": "16:30:00",
+    "capacity": 100,
+    "soldTickets": 100,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 34,
+    "movieId": 12,
+    "date": "2026-12-27",
+    "time": "16:30:00",
+    "capacity": 120,
+    "soldTickets": 35,
+    "ticketPrice": 8.5
+  },
+  {
+    "id": 29,
+    "movieId": 7,
+    "date": "2026-12-26",
+    "time": "14:00:00",
+    "capacity": 80,
+    "soldTickets": 69,
+    "ticketPrice": 9.0
+  },
+  {
+    "id": 24,
+    "movieId": 2,
+    "date": "2026-12-24",
+    "time": "21:30:00",
+    "capacity": 80,
+    "soldTickets": 13,
+    "ticketPrice": 12.0
+  },
+  {
+    "id": 42,
+    "movieId": 20,
+    "date": "2026-12-29",
+    "time": "16:30:00",
+    "capacity": 120,
+    "soldTickets": 0,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 43,
+    "movieId": 21,
+    "date": "2026-12-29",
+    "time": "19:00:00",
+    "capacity": 80,
+    "soldTickets": 18,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 26,
+    "movieId": 4,
+    "date": "2026-12-25",
+    "time": "16:30:00",
+    "capacity": 80,
+    "soldTickets": 48,
+    "ticketPrice": 10.5
+  },
+  {
+    "id": 20,
+    "movieId": 20,
+    "date": "2026-12-23",
+    "time": "21:30:00",
+    "capacity": 100,
+    "soldTickets": 81,
+    "ticketPrice": 13.5
+  },
+  {
+    "id": 46,
+    "movieId": 2,
+    "date": "2026-12-30",
+    "time": "16:30:00",
+    "capacity": 80,
+    "soldTickets": 55,
+    "ticketPrice": 13.5
+  }
+]
