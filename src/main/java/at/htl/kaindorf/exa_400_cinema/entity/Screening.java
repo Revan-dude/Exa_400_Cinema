@@ -27,9 +27,9 @@ public class Screening {
     @JsonFormat(pattern = "HH:mm:ss")
     private LocalTime time;
 
-    private int capacity;
+    private Integer capacity;
 
-    private int soldTickets;
+    private Integer soldTickets;
 
     private double ticketPrice;
 }

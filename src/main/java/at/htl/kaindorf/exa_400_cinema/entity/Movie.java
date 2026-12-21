@@ -15,12 +15,12 @@ public class Movie {
     @EqualsAndHashCode.Include
     private String title;
 
-    private int duration;
+    private Integer duration;
 
     @EqualsAndHashCode.Include
-    private int releaseYear;
+    private Integer releaseYear;
 
-    private int ageRating;
+    private Integer ageRating;
 
     private Genre genre;
 }

@@ -10,7 +10,7 @@ import java.time.LocalTime;
 
 public record CreateScreeningDto(
     long movieId,
-    int capacity,
+    Integer capacity,
     double ticketPrice,
 
     @JsonFormat(pattern = "dd.MM.yyyy")
